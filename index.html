@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6f91">
+  <title>For Sanuka Murmu — Teacher Madam 💗</title>
+  <style>
+    :root { --pink:#ff6f91; --deep:#9b315b; --cream:#fff8f4; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; font-family:Georgia, "Times New Roman", serif;
+      color:#55243b; background:radial-gradient(circle at top,#ffe2eb 0,#fff6f7 42%,#fffaf1 100%);
+      overflow-x:hidden;
+    }
+    .screen { min-height:100vh; display:grid; place-items:center; padding:24px; }
+    .intro { text-align:center; max-width:680px; }
+    .tiny { letter-spacing:4px; text-transform:uppercase; font:12px Arial,sans-serif; color:#a65c78; }
+    h1 { font-size:clamp(2.6rem,8vw,5rem); margin:14px 0; color:var(--deep); }
+    p { line-height:1.7; }
+    .envelope {
+      width:min(290px,75vw); height:190px; margin:34px auto 22px; position:relative;
+      background:#ffb4c8; border-radius:12px; box-shadow:0 18px 35px #a83c6430;
+      display:grid; place-items:center; cursor:pointer; border:0;
+      transition:transform .25s;
+    }
+    .envelope:hover { transform:translateY(-5px) rotate(-1deg); }
+    .envelope:before { content:""; position:absolute; inset:0; background:#ff91ae;
+      clip-path:polygon(0 0,50% 58%,100% 0); border-radius:12px 12px 0 0; }
+    .heart { font-size:58px; z-index:1; filter:drop-shadow(0 4px 3px #a83c6430); }
+    .hint { font:14px Arial,sans-serif; color:#a65c78; }
+    .hidden { display:none !important; }
+    main { max-width:900px; width:100%; margin:auto; padding:42px 20px 70px; text-align:center; }
+    .hero { animation:rise .9s ease both; }
+    @keyframes rise { from{opacity:0;transform:translateY(22px)} to{opacity:1;transform:none} }
+    .eyebrow { color:#bd6685; letter-spacing:3px; font:12px Arial,sans-serif; text-transform:uppercase; }
+    .message { background:#ffffffbd; border:1px solid #ffd5e0; border-radius:24px; padding:25px;
+      margin:25px auto; max-width:700px; box-shadow:0 12px 35px #a83c6410; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin:24px 0; }
+    .gallery img { width:100%; height:240px; object-fit:cover; border-radius:18px; box-shadow:0 8px 22px #a83c6420; }
+    .gallery .placeholder { min-height:220px; border:2px dashed #f3a8bd; border-radius:18px;
+      display:grid; place-items:center; padding:20px; color:#b56b84; background:#fff9fb; font:14px Arial,sans-serif; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin:22px 0; }
+    button, .file-label { border:0; border-radius:999px; padding:13px 20px; cursor:pointer;
+      background:var(--pink); color:white; font: bold 14px Arial,sans-serif; box-shadow:0 6px 16px #d85a8230; }
+    button.secondary, .file-label.secondary { background:#fff; color:#a34267; border:1px solid #f4bfd0; }
+    button:hover, .file-label:hover { transform:translateY(-2px); }
+    input[type=file] { display:none; }
+    .music-note { font:13px Arial,sans-serif; color:#a65c78; }
+    footer { margin-top:45px; color:#b77b91; font:12px Arial,sans-serif; }
+    .confetti { position:fixed; top:-20px; width:9px; height:14px; pointer-events:none; z-index:5;
+      animation:fall linear forwards; }
+    @keyframes fall { to { transform:translateY(110vh) rotate(720deg); opacity:.2; } }
+    .signature { color:#a34267; font-style:italic; font-size:1.2rem; }
+    /* ================================= */
+/* NEW BIRTHDAY FEATURES CSS */
+/* ================================= */
+
+.gift-section,
+.compliment-section,
+.wish-section {
+    text-align: center;
+    padding: 30px 20px;
+    margin: 25px auto;
+    max-width: 700px;
+    background: #fff0f5;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px #e8a3bb55;
+}
+
+.gift-section button,
+.compliment-section button,
+.wish-section button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #e75480;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gift-section button:hover,
+.compliment-section button:hover,
+.wish-section button:hover {
+    transform: scale(1.08);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Floating hearts */
+
+.floating-heart {
+    position: fixed;
+    bottom: -40px;
+    font-size: 25px;
+    pointer-events: none;
+    z-index: 999;
+    animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+    #typingMessage { min-height: 3em; white-space: pre-wrap; }
+    .gift-section, .compliment-section, .wish-section { line-height: 1.6; }
+    @media (max-width: 520px) {
+      main { padding: 28px 14px 55px; }
+      .message, .gift-section, .compliment-section, .wish-section { padding: 20px 15px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="screen" id="welcome">
+    <div class="intro">
+      <div class="tiny">A tiny page, with a big wish</div>
+      <h1>Sanuka, your little surprise is here! ✨</h1>
+      <p>Teacher Madam, this little corner of the internet is all yours.<br>Ready for your birthday surprise?</p>
+      <button class="envelope" id="openBtn" aria-label="Open your birthday surprise">
+        <span class="heart">💌</span>
+      </button>
+      <div class="hint">Tap the envelope to open your surprise</div>
+    </div>
+  </section>
+
+  <main id="surprise" class="hidden">
+    <div class="hero">
+      <div class="eyebrow">Today is all about you</div>
+      <h1>Happy Birthday, <span id="friendName">Beautiful Soul</span>! 🎂</h1>
+      <p>May your day be full of laughter, lovely surprises, and memories worth keeping.</p>
+    </div>
+
+    <section class="message">
+      <div style="font-size:35px">💗</div>
+      <h2>A little note for you</h2>
+      <p id="birthdayMessage">You make ordinary moments brighter just by being yourself.
+        I hope this new year brings you exciting adventures, peaceful days, big smiles,
+        and every little thing that makes your heart happy. Thank you for being such a
+        wonderful friend. Keep shining — the world is better with your sparkle in it!</p>
+      <div class="signature">With lots of good wishes 💕</div>
+    </section>
+
+    <h2>Our little memory lane 📸</h2>
+    <p>Some moments are too special to stay only in a camera roll.</p>
+    <div class="gallery" id="gallery">
+      <div class="placeholder">Add your favourite photo as <b>photo1.jpg</b></div>
+      <div class="placeholder">Add another memory as <b>photo2.jpg</b></div>
+      <div class="placeholder">Add a fun picture as <b>photo3.jpg</b></div>
+    </div>
+    <!-- TYPING BIRTHDAY MESSAGE -->
+    <section class="message">
+      <h2>💌 A Special Message</h2>
+      <p id="typingMessage"></p>
+    </section>
+
+    <!-- MYSTERY GIFT -->
+    <section class="gift-section">
+      <h2>🎁 A Mystery Gift for Teacher Mada</h2>
+      <div id="giftBox">
+        <div style="font-size:75px; margin:12px;">🎁</div>
+        <button type="button" onclick="openGift()">Open Your Gift 💗</button>
+      </div>
+      <div id="giftMessage" class="hidden">
+        <h2>Surprise, Sanuka! 🎉</h2>
+        <p>Your friendship is a beautiful gift. Happy Birthday! 💗</p>
+      </div>
+    </section>
+
+    <!-- RANDOM COMPLIMENTS -->
+    <section class="compliment-section">
+      <h2>🌸 Little Compliments</h2>
+      <p id="compliment">Click below for a special message!</p>
+      <button type="button" onclick="showCompliment()">Show Compliment ✨</button>
+    </section>
+
+    <!-- MAKE A WISH -->
+    <section class="wish-section">
+      <h2>🕯️ Make a Birthday Wish</h2>
+      <button type="button" onclick="makeWish()">Make a Wish 💗</button>
+      <p id="wishMessage"></p>
+    </section>
+
+    <div class="actions">
+      <button id="musicBtn">▶ Play our song</button>
+      <button class="secondary" id="againBtn">🎉 More confetti!</button>
+    </div>
+    <p class="music-note" id="musicStatus">Music starts when you press play (some browsers block automatic audio).</p>
+    <audio id="birthdayAudio" src="song.mp4" preload="none" loop></audio>
+    <footer>Made with care for Sanuka Murmu — our one and only Teacher Madam 💗</footer>
+  </main>
+
+  <script>
+    // PERSONALIZE THESE THREE SETTINGS:
+    const FRIEND_NAME = "Sanuka Murmu";
+    const PERSONAL_MESSAGE = "Happy Birthday, Sanuka — and Teacher Madam! 💗\n\nFrom random laughs to unforgettable little moments, you have made friendship feel extra special. I hope this year brings you the happiness you give to everyone around you, beautiful surprises, new adventures, and countless reasons to smile. Keep being your wonderful, funny, kind self. No matter how busy life gets, I hope we always keep making memories worth looking back on. Today is your day, so enjoy every second. You deserve all the love and happiness in the world.\n\nWith lots of love and friendship, always! ✨"; // Personalized birthday note
+    const PHOTO_FILES = ["photo1.jpg", "photo2.jpg", "photo3.jpg"];
+
+    document.getElementById("friendName").textContent = FRIEND_NAME;
+    if (PERSONAL_MESSAGE.trim()) document.getElementById("birthdayMessage").textContent = PERSONAL_MESSAGE;
+
+    const gallery = document.getElementById("gallery");
+    gallery.innerHTML = "";
+    PHOTO_FILES.forEach((src, i) => {
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = `Birthday memory ${i + 1}`;
+      img.onerror = () => {
+        const box = document.createElement("div");
+        box.className = "placeholder";
+        box.textContent = `Add your photo as ${src.split("/").pop()}`;
+        img.replaceWith(box);
+      };
+      gallery.appendChild(img);
+    });
+
+    function celebrate() {
+      const symbols = ["💗","✨","🎉","🌸","💖","⭐"];
+      for (let i=0; i<65; i++) {
+        const bit = document.createElement("div");
+        bit.className = "confetti";
+        bit.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+        bit.style.left = Math.random()*100 + "vw";
+        bit.style.animationDuration = (2.5 + Math.random()*3) + "s";
+        bit.style.fontSize = (12 + Math.random()*16) + "px";
+        document.body.appendChild(bit);
+        setTimeout(() => bit.remove(), 6000);
+      }
+    }
+    // 1. MYSTERY GIFT
+
+function openGift() {
+    document.getElementById("giftBox").classList.add("hidden");
+
+    document.getElementById("giftMessage")
+        .classList.remove("hidden");
+
+    celebrate();
+}
+
+
+// 2. RANDOM COMPLIMENTS
+
+const compliments = [
+    "You make ordinary moments unforgettable! 💗",
+    "Your friendship is a beautiful gift! 🎁",
+    "Never stop smiling, Teacher Mada! 😊",
+    "You deserve happiness every day! 🌸",
+    "Thank you for being an amazing friend! ✨"
+];
+
+function showCompliment() {
+    const random = Math.floor(
+        Math.random() * compliments.length
+    );
+
+    document.getElementById("compliment").textContent =
+        compliments[random];
+}
+
+
+// 3. MAKE A WISH
+
+function makeWish() {
+    document.getElementById("wishMessage").textContent =
+        "✨ May all your dreams come true, Sanuka! 💗";
+
+    celebrate();
+}
+
+
+// 4. FLOATING HEARTS
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.textContent = "💗";
+    heart.className = "floating-heart";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 5000);
+}
+
+setInterval(createHeart, 700);
+
+
+    // Typing message: starts after the welcome envelope is opened.
+    const typingText = "Happy Birthday, Sanuka! You are an amazing friend. Keep smiling, Teacher Madam! 💗";
+    let typingIndex = 0;
+    let typingStarted = false;
+    function typeBirthdayMessage() {
+      const element = document.getElementById("typingMessage");
+      if (element && typingIndex < typingText.length) {
+        element.textContent += typingText.charAt(typingIndex++);
+        setTimeout(typeBirthdayMessage, 55);
+      }
+    }
+
+    document.getElementById("openBtn").addEventListener("click", () => {
+      document.getElementById("welcome").classList.add("hidden");
+      document.getElementById("surprise").classList.remove("hidden");
+      window.scrollTo(0,0);
+      if (!typingStarted) {
+        typingStarted = true;
+        typeBirthdayMessage();
+      }
+      celebrate();
+    });
+    document.getElementById("againBtn").addEventListener("click", celebrate);
+
+    const audio = document.getElementById("birthdayAudio");
+    const musicBtn = document.getElementById("musicBtn");
+    const musicStatus = document.getElementById("musicStatus");
+    musicBtn.addEventListener("click", async () => {
+      try {
+        if (audio.paused) {
+          await audio.play();
+          musicBtn.textContent = "⏸ Pause song";
+          musicStatus.textContent = "Now playing your birthday soundtrack 💗";
+        } else {
+          audio.pause();
+          musicBtn.textContent = "▶ Play our song";
+          musicStatus.textContent = "Song paused.";
+        }
+      } catch {
+        musicStatus.textContent = "Add your song as assets/song.mp3, then try again.";
+      }
+    });
+  </script>
+</body>
+</html>
